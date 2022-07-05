@@ -1,6 +1,6 @@
-    The uboot and kernel SPI driver will check the vendor id and chip id of SPI flash to determine the size of SPI flash.
- So, if there is no recognized record in the spi driver, both uboot and kernel may report error message and cause carsh. 
-This is a very critical issue.
+    The uboot and kernel SPI driver will check the vendor id and chip id of SPI flash to 
+determine the size of SPI flash. So, if there is no recognized record in the spi driver, both
+uboot and kernel may report error message and cause carsh. This is a very critical issue.
 
     How to add new SPI Flash record ?
     For uboot, please check the file in uboot\drivers\spi_flash.c
